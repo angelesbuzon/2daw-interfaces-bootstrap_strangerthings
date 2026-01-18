@@ -17,8 +17,6 @@ h1, h2, h3, h4 {
     color: red;
 }
 
-h1, h2 {text-align: center;}
-
 h1 {font-size: 4rem;}
 h2 {font-size: 3rem;}
 h3 {font-size: 1.5rem;}
@@ -48,10 +46,6 @@ header nav ul.navbar-nav {
     }
 }
 
-header nav div:has(img) {
-    width: 30%;
-}
-
 /* Banner */
 #banner {
     border-bottom: 3px solid red;
@@ -61,10 +55,6 @@ header nav div:has(img) {
     min-height: 80vh;
     display: flex;
     align-items: center;
-
-    & > div {
-        text-align: center;
-    }
 
     .btn {
         text-transform: uppercase;
@@ -87,6 +77,7 @@ header nav div:has(img) {
         width: fit-content;
         background-color: #333;
         border: 1px solid #5f5f5f;
+        color: #a7a7a7;
     }
 }
 
